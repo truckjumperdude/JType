@@ -1,5 +1,5 @@
-public class App {
+public class JType {
     public static void main(String[] args) throws Exception {
-        System.out.println("Hello, World!");
+        Display display = new Display();
     }
 }
